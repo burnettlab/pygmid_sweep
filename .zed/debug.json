@@ -3,32 +3,49 @@
 // For more documentation on how to configure debug tasks,
 // see: https://zed.dev/docs/debugger
 [
-  {
-    "adapter": "Debugpy",
-    "label": "Pygmid Sweep - GF180",
-    "request": "launch",
-    "python": "/mnt/shared/pygmid/$UV_PROJECT_ENVIRONMENT/bin/python",
-    "args": ["--config", "$TECHSWEEP_DIR"],
-    "cwd": "/mnt/shared/share/pdk/gf180mcu/",
-    "program": "/mnt/shared/pygmid_sweep/src/pygmid_sweep/main.py",
-    "env": {
-      "PDK": "gf180mcuD",
-      "PDK_ROOT": "/mnt/shared/share/pdk/gf180mcu",
-      "TECHSWEEP_DIR": "/mnt/shared/share/pdk/gf180mcu/techsweeps",
+    {
+        "adapter": "Debugpy",
+        "label": "Pygmid Sweep - GF180",
+        "request": "launch",
+        "python": "/home/bhippe/share/pdk/.venv/bin/python",
+        "args": ["--config", "$TECHSWEEP_DIR"],
+        "cwd": "/home/bhippe/share/pdk/gf180mcu/",
+        "program": "/home/bhippe/pygmid_sweep/src/pygmid_sweep/main.py",
+        "env": {
+            "PDK": "gf180mcuD",
+            "PDK_ROOT": "/home/bhippe/share/pdk/gf180mcu",
+            "TECHSWEEP_DIR": "/home/bhippe/share/pdk/gf180mcu/techsweeps"
+        }
     },
-  },
-  {
-    "adapter": "Debugpy",
-    "label": "Pygmid Sweep - IHP130",
-    "request": "launch",
-    "python": "/mnt/shared/pygmid/$UV_PROJECT_ENVIRONMENT/bin/python",
-    "args": ["--config", "$TECHSWEEP_DIR"],
-    "cwd": "/mnt/shared/share/pdk/IHP-Open-PDK/",
-    "program": "/mnt/shared/pygmid_sweep/src/pygmid_sweep/main.py",
-    "env": {
-      "PDK": "ihp-sg13g2",
-      "PDK_ROOT": "/mnt/shared/share/pdk/IHP-Open-PDK",
-      "TECHSWEEP_DIR": "/mnt/shared/share/pdk/IHP-Open-PDK/techsweeps",
+    {
+        "adapter": "Debugpy",
+        "label": "Pygmid Sweep - IHP130",
+        "request": "launch",
+        "python": "/home/bhippe/share/pdk/.venv/bin/python",
+        "args": ["--config", "$TECHSWEEP_DIR"],
+        "cwd": "/home/bhippe/share/pdk/IHP-Open-PDK/",
+        "program": "/home/bhippe/pygmid_sweep/src/pygmid_sweep/main.py",
+        "env": {
+            "PDK": "ihp-sg13g2",
+            "PDK_ROOT": "/home/bhippe/share/pdk/IHP-Open-PDK",
+            "TECHSWEEP_DIR": "/home/bhippe/share/pdk/IHP-Open-PDK/techsweeps"
+        }
     },
-  },
+    {
+        "adapter": "Debugpy",
+        "label": "Pygmid Sweep - Sky130",
+        "request": "launch",
+        "python": "/home/bhippe/share/pdk/.venv/bin/python",
+        "args": ["--config", "$TECHSWEEP_DIR"],
+        "cwd": "/home/bhippe/share/pdk/sky130/",
+        "program": "/home/bhippe/pygmid_sweep/src/pygmid_sweep/main.py",
+        "env": {
+            "PDK": "sky130",
+            "PDK_ROOT": "/home/bhippe/share/pdk/sky130",
+            "TECHSWEEP_DIR": "/home/bhippe/share/pdk/sky130/techsweeps",
+            "SKY130_VERSION": "sky130_release_0.1.0",
+            "DEBUGPY_LOG_DIR": "/home/bhippe/tmp/debugpy-logs"
+        },
+        "logToFile": true
+    }
 ]
